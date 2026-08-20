@@ -31,24 +31,32 @@ A Streamlit web app that generates a custom birthday card by combining AI image 
 
 1. Clone the repository
 
-   git clone https://github.com/gautham-marihal/ai-birthday-card-generator.git
-   cd ai-birthday-card-generator
+```
+git clone https://github.com/gautham-marihal/ai-birthday-card-generator.git
+cd ai-birthday-card-generator
+```
 
 2. Install dependencies
 
-   pip install -r requirements.txt
+```
+pip install -r requirements.txt
+```
 
 3. Set up your API key
 
-   Create a .env file in the project root:
+Create a `.env` file in the project root:
 
-   OPENAI_API_KEY=your_openai_api_key_here
+```
+OPENAI_API_KEY=your_openai_api_key_here
+```
 
 4. Run the app
 
-   streamlit run code.py
+```
+streamlit run code.py
+```
 
-   The app will open automatically in your browser at http://localhost:8501
+The app will open automatically in your browser at `http://localhost:8501`
 
 ## Usage
 
@@ -59,13 +67,15 @@ A Streamlit web app that generates a custom birthday card by combining AI image 
 
 ## Project Structure
 
+```
 ai-birthday-card-generator/
-├── code.py              Main Streamlit app
-├── Poppins/              Bundled font used for card text overlay
-│   └── Poppins-Bold.ttf
-├── requirements.txt      Python dependencies
-├── .env                  API key (not committed — create this yourself)
+├── code.py                 # Main Streamlit app
+├── Poppins/
+│   └── Poppins-Bold.ttf    # Bundled font used for card text overlay
+├── requirements.txt        # Python dependencies
+├── .env                     # API key (not committed — create this yourself)
 └── README.md
+```
 
 ## Requirements
 
